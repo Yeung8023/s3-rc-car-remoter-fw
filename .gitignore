@@ -1,0 +1,14 @@
+# ESP-IDF build output
+build/
+sdkconfig
+.cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
